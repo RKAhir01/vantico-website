@@ -152,7 +152,7 @@ footer{text-align:center;padding:30px;font-size:12px;letter-spacing:.2em;color:v
 <script>
 (function(){
 var D=JSON.parse(document.getElementById('site-data').textContent),first=true;
-function safe(u){return /^(\/_blob\/|https:\/\/)/.test(u)}
+function safe(u){return /^(\/_blob\/|images\/|https:\/\/)/.test(u)}
 var cur=-1,md=document.getElementById('modal');
 function fill(i){var c=D.cards[i];if(!c){closeC();return}document.getElementById('mt').textContent=c.t;document.getElementById('md').textContent=c.d;var b=document.getElementById('mbody');b.textContent='';
 if(!c.products.length){var e=document.createElement('p');e.textContent='Products jald aa rahe hain.';b.appendChild(e);return}
